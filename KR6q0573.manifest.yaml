@@ -1,0 +1,335 @@
+canonical_identifier: bkk:krp/KR6q0573/v1
+canonical_location: https://kanripo.org/bkk/KR6q0573/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 灤州萬善暉州昊禪師語錄
+  identifiers:
+    alt_id:
+    - J39nB460
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J39/J39nB460.xml
+    old_id: J39nB460
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0573_000.yaml, hash: 'sha256:93de70011642ac644d371d2d4fe3aba102439e2576ac613adadca7118068ce66'}
+  - {seq: 1, filename: KR6q0573_001.yaml, hash: 'sha256:4270f8f2e1718a5d49bbce9cb3c0d52c03ca4d8ef8f8de8a1a677cd269db58b8'}
+  - {seq: 2, filename: KR6q0573_002.yaml, hash: 'sha256:b44d8010d8463017b1f91c3f49113388f169fbdb4378b0dcc5f87d44f3f91089'}
+  - {seq: 3, filename: KR6q0573_003.yaml, hash: 'sha256:55523538c9e8157afbe591b72300c187704ee8b519bedede6fbb7c4c514fa602'}
+  - {seq: 4, filename: KR6q0573_004.yaml, hash: 'sha256:d02ecd6e16c80bdf47ba98c2f67e3787eab30ad1bf4f781211e97c9795f99a85'}
+  - {seq: 5, filename: KR6q0573_005.yaml, hash: 'sha256:efed549b02fa4818488621d5a8cb9bb490dc06d73fcd5fbab156f7c7a5754646'}
+  - {seq: 7, filename: KR6q0573_007.yaml, hash: 'sha256:8bf6b458b55112b2bd1c2c783dc6517b327544cdfdba429074ffb28832671ab7'}
+  - {seq: 8, filename: KR6q0573_008.yaml, hash: 'sha256:fc1d90f36dacee399c2d783ff0733e57543a6b948cfd941bfedff649484c5d2f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0573_000.markers.yaml, hash: 'sha256:4b29b80696900dbb7d43ccfce2efbab4ab05fcbce366369f379f5c1b9bbaddb0'}
+  - {seq: 1, role: markers, filename: assets/KR6q0573_001.markers.yaml, hash: 'sha256:bcc90bb80b7c64266a476aa056f46931471de5f65f190900a07ce873950909a6'}
+  - {seq: 2, role: markers, filename: assets/KR6q0573_002.markers.yaml, hash: 'sha256:9c71a0a05b32338bce1ed9042fe1288776f05808ce59c3534a36f47c67b5a4af'}
+  - {seq: 3, role: markers, filename: assets/KR6q0573_003.markers.yaml, hash: 'sha256:6c6ddacdf1cad83eb7fdab184d1b5df5a22d2d67d935e9b4b33db1969b0232e1'}
+  - {seq: 4, role: markers, filename: assets/KR6q0573_004.markers.yaml, hash: 'sha256:2f248c3366a6a98aab43bead5dddc9c2fecab1ad8215eeb06d1eaa4f6fa38c1c'}
+  - {seq: 5, role: markers, filename: assets/KR6q0573_005.markers.yaml, hash: 'sha256:827df1b39cd4e27f57765daa671cdb0dc562f9ae82905a9ea9f9975dce0eead2'}
+  - {seq: 7, role: markers, filename: assets/KR6q0573_007.markers.yaml, hash: 'sha256:817e18bca838c73bb5743e6c7351de7aa8668d7bb2a622bcb9b51ed409c89058'}
+  - {seq: 8, role: markers, filename: assets/KR6q0573_008.markers.yaml, hash: 'sha256:90715457a6ea3f30967a1fe2cf9129c7a303694c8dfc22a253b27d2e779a7427'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0573_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0573_J_000-mulu-2
+    span:
+    - front
+    - 359
+    - 359
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0573_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 4018
+  label: 暉州禪師住灤洲澤它萬善寺語錄卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0573_J_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 住灤洲澤它萬善寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0573_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 1746
+  label: 灤陽高山石佛禪院暉洲禪師語錄卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0573_J_002-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 住灤陽高山石佛禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0573_J_003-juan-start
+    span:
+    - body
+    - 0
+    - 3211
+  label: 盛京奉天府華嚴寺暉洲禪師語錄卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0573_J_003-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 住盛京奉天府華嚴寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0573_J_004-juan-start
+    span:
+    - body
+    - 0
+    - 3474
+  label: 三韓寧遠州地藏寺暉洲和尚語錄卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0573_J_004-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 住三韓寧遠州地藏寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0573_J_004-mulu-2
+    span:
+    - body
+    - 2778
+    - 2778
+  label: 住遼東剌兒山朝陽寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0573_J_005-juan-start
+    span:
+    - body
+    - 0
+    - 3016
+  label: 暉洲禪師住三韓寧遠州地藏寺語錄卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0573_J_005-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 復住三韓寧遠州地藏寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0573_J_005-mulu-2
+    span:
+    - body
+    - 1790
+    - 1790
+  label: 住永平府樂亭聖嚴寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0573_J_6a-juan-start
+    span:
+    - body
+    - 0
+    - 6724
+  label: 暉洲旲禪師隨錄小參卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0573_J_6a-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 隨緣小參
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0573_J_6a-mulu-2
+    span:
+    - body
+    - 3210
+    - 3210
+  label: 垂問
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0573_J_6a-mulu-3
+    span:
+    - body
+    - 4243
+    - 4243
+  label: 入室機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0573_J_6a-mulu-4
+    span:
+    - body
+    - 4814
+    - 4814
+  label: 問答機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0573_J_6a-mulu-5
+    span:
+    - body
+    - 5854
+    - 5854
+  label: 請益
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0573_J_6a-mulu-6
+    span:
+    - body
+    - 6699
+    - 6699
+  label: 咐囑
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0573_J_6b-juan-start
+    span:
+    - body
+    - 0
+    - 4157
+  label: 暉洲旲禪師語錄卷之六下
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0573_J_6b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 代古
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0573_J_6b-mulu-2
+    span:
+    - body
+    - 150
+    - 150
+  label: 別古
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0573_J_6b-mulu-3
+    span:
+    - body
+    - 256
+    - 256
+  label: 拈古
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0573_J_6b-mulu-4
+    span:
+    - body
+    - 2276
+    - 2276
+  label: 頌古
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0573_J_6b-mulu-5
+    span:
+    - body
+    - 3021
+    - 3021
+  label: 佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0573_J_6b-mulu-6
+    span:
+    - body
+    - 3609
+    - 3609
+  label: 略狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0573_J_6b-mulu-7
+    span:
+    - body
+    - 3918
+    - 3918
+  label: 附峻峰和尚陞座法語
+  type: mulu
+  level: 1
+hash: sha256:71e1a64f78970c178a3ae0bc0b53213a337bf291c20b9265a0e52689b91826ea
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
