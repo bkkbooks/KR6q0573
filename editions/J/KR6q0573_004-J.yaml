@@ -8,8 +8,8 @@ body:
   hash: sha256:0f92ca5367a6266fdd443dd3efecf385ce9de9b2e725d92f495ab7c8921683e4
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 三韓寧遠州地藏寺暉洲和尚語錄卷之四, id: KR6q0573_J_004-juan-start, juan_n: '004', jhead: 三韓寧遠州地藏寺暉洲和尚語錄卷之四}
-  - {type: 其他, offset: 5, content: 住三韓寧遠州地藏寺語錄, id: KR6q0573_J_004-mulu-1, level: '1'}
-  - {type: 其他, offset: 2778, content: 住遼東剌兒山朝陽寺語錄, id: KR6q0573_J_004-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 5, content: 住三韓寧遠州地藏寺語錄, id: KR6q0573_J_004-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2778, content: 住遼東剌兒山朝陽寺語錄, id: KR6q0573_J_004-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 3474, content: 暉洲旲禪師語錄卷第四終, id: KR6q0573_J_004-juan-end, juan_n: '004', jhead: 暉洲旲禪師語錄卷第四終}
 metadata:
   title: 灤州萬善暉州昊禪師語錄
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J39/J39nB460.xml
     old_id: J39nB460
-hash: sha256:1450033650214da4d61af177aa9d0c4ed11bcc6b8f83169d849980ee4bd5f9a3
+hash: sha256:f7adf4199ddc01ba71861ce44e8433347d4916a1853312c40e887993ed875433

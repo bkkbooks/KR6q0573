@@ -8,7 +8,7 @@ body:
   hash: sha256:f0ec89e37347d4872a7eaac9ceb5296a030c915ea7b8ce4b199de648108e4f8c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 灤陽高山石佛禪院暉洲禪師語錄卷之二, id: KR6q0573_J_002-juan-start, juan_n: '002', jhead: 灤陽高山石佛禪院暉洲禪師語錄卷之二}
-  - {type: 其他, offset: 4, content: 住灤陽高山石佛禪院語錄, id: KR6q0573_J_002-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 住灤陽高山石佛禪院語錄, id: KR6q0573_J_002-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1746, content: 暉洲旲禪師語錄卷第二終, id: KR6q0573_J_002-juan-end, juan_n: '002', jhead: 暉洲旲禪師語錄卷第二終}
 metadata:
   title: 灤州萬善暉州昊禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J39/J39nB460.xml
     old_id: J39nB460
-hash: sha256:5e76b47331b9f2dec3c6474562ade2fd9ecfe409b43872f6ad3c388accf707a9
+hash: sha256:d472f670b889044ead5e30abe6f3dce157411d56985a458bc12d4d81d39ce67d

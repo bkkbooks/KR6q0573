@@ -8,7 +8,7 @@ body:
   hash: sha256:e0f6cdff92122a718f05d6d93c83021272635dee4d1df3677d8a78b7349c2ab1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 盛京奉天府華嚴寺暉洲禪師語錄卷之三, id: KR6q0573_J_003-juan-start, juan_n: '003', jhead: 盛京奉天府華嚴寺暉洲禪師語錄卷之三}
-  - {type: 其他, offset: 5, content: 住盛京奉天府華嚴寺語錄, id: KR6q0573_J_003-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 5, content: 住盛京奉天府華嚴寺語錄, id: KR6q0573_J_003-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 3211, content: 暉洲旲禪師語錄卷第三終, id: KR6q0573_J_003-juan-end, juan_n: '003', jhead: 暉洲旲禪師語錄卷第三終}
 metadata:
   title: 灤州萬善暉州昊禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J39/J39nB460.xml
     old_id: J39nB460
-hash: sha256:93f2e31304d724d37b920f2afa6b2c76d578536562856081e69d760136f2c049
+hash: sha256:a6916306f3682a8270da8458d595b15c29dd63b7322cfd33fe107ecdde37f10e

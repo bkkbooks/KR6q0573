@@ -4,11 +4,7 @@ markers:
   front: []
   body:
   - {type: line-break, offset: 0, content: '', id: KR6q0573_J_005-0736c02, ed: J, 'n': 0736c02}
-  - {type: xml-element, offset: 0, content: '', id: KR6q0573_J_005-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': other}}
-  - {type: xml-element, offset: 2, content: '', id: KR6q0573_J_005-bkkxmlele2, name: note, role: open, attrs: {place: inline}}
   - {type: indent, offset: 4, content: 　, id: KR6q0573_J_005-bkkind1}
-  - {type: xml-element, offset: 6, content: '', id: KR6q0573_J_005-bkkxmlele3, name: note, role: close, attrs: {place: inline}}
-  - {type: xml-element, offset: 6, content: '', id: KR6q0573_J_005-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
   - {type: line-break, offset: 6, content: '', id: KR6q0573_J_005-0736c03, ed: J, 'n': 0736c03}
   - {type: xml-element, offset: 6, content: '', id: pJ39p0736c0301, name: p, role: open, attrs: {'xml:id': pJ39p0736c0301}}
   - {type: punctuation, offset: 21, content: ，, id: KR6q0573_J_005-bkkpn1}
@@ -116,6 +112,7 @@ markers:
   - {type: punctuation, offset: 361, content: ：, id: KR6q0573_J_005-bkkpn81}
   - {type: punctuation, offset: 361, content: 「, id: KR6q0573_J_005-bkkpn82}
   - {type: punctuation, offset: 365, content: ，, id: KR6q0573_J_005-bkkpn83}
+  - {type: variant, offset: 368, length: 1, content: 俗《暉洲旲禪師語錄》（日本駒澤大學藏又續藏第42套第5卷第11a頁第1行）, 嘉興: 浴}
   - {type: punctuation, offset: 369, content: 。, id: KR6q0573_J_005-bkkpn84}
   - {type: punctuation, offset: 369, content: 」, id: KR6q0573_J_005-bkkpn85}
   - {type: line-break, offset: 370, content: '', id: KR6q0573_J_005-0736c22, ed: J, 'n': 0736c22}
@@ -602,12 +599,9 @@ markers:
   - {type: line-break, offset: 1790, content: '', id: KR6q0573_J_005-0737c09, ed: J, 'n': 0737c09}
   - {type: line-break, offset: 1790, content: '', id: KR6q0573_J_005-0737c10, ed: J, 'n': 0737c10}
   - {type: line-break, offset: 1790, content: '', id: KR6q0573_J_005-0737c11, ed: J, 'n': 0737c11}
+  - {type: voice, offset: 1790, id: h1, length: 16, name: head, source: xml, path: [1]}
   - {type: line-break, offset: 1806, content: '', id: KR6q0573_J_005-0737c12, ed: J, 'n': 0737c12}
-  - {type: xml-element, offset: 1806, content: '', id: KR6q0573_J_005-bkkxmlele5, name: byline, role: open, attrs: {'cb:type': other}}
-  - {type: xml-element, offset: 1808, content: '', id: KR6q0573_J_005-bkkxmlele6, name: note, role: open, attrs: {place: inline}}
   - {type: indent, offset: 1810, content: 　, id: KR6q0573_J_005-bkkind2}
-  - {type: xml-element, offset: 1812, content: '', id: KR6q0573_J_005-bkkxmlele7, name: note, role: close, attrs: {place: inline}}
-  - {type: xml-element, offset: 1814, content: '', id: KR6q0573_J_005-bkkxmlele8, name: byline, role: close, attrs: {'cb:type': other}}
   - {type: line-break, offset: 1814, content: '', id: KR6q0573_J_005-0737c13, ed: J, 'n': 0737c13}
   - {type: xml-element, offset: 1814, content: '', id: pJ39p0737c1301, name: p, role: open, attrs: {'xml:id': pJ39p0737c1301}}
   - {type: punctuation, offset: 1826, content: ，, id: KR6q0573_J_005-bkkpn468}
@@ -1087,4 +1081,4 @@ markers:
   - {type: page-break, offset: 3016, content: '', id: KR6q0573_J_005-0738c, 'n': 0738c, ed: J, source_xml_id: J39.B460.0738c}
   - {type: line-break, offset: 3016, content: '', id: KR6q0573_J_005-0738c01, ed: J, 'n': 0738c01}
   back: []
-hash: sha256:6fe3ff9002b129adabe5b1ec6b7b9fcd0b66ff75eef1db53d16c7ab955ca0e72
+hash: sha256:d12636610ad5454961e47d3f4e4959d8cd33c7eca21c7ad94820bc44e8cf6930

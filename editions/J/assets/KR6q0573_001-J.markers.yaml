@@ -4,11 +4,7 @@ markers:
   front: []
   body:
   - {type: line-break, offset: 0, content: '', id: KR6q0573_J_001-0728b02, ed: J, 'n': 0728b02}
-  - {type: xml-element, offset: 0, content: '', id: KR6q0573_J_001-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': other}}
-  - {type: xml-element, offset: 4, content: '', id: KR6q0573_J_001-bkkxmlele2, name: note, role: open, attrs: {place: inline}}
   - {type: indent, offset: 6, content: 　, id: KR6q0573_J_001-bkkind1}
-  - {type: xml-element, offset: 8, content: '', id: KR6q0573_J_001-bkkxmlele3, name: note, role: close, attrs: {place: inline}}
-  - {type: xml-element, offset: 8, content: '', id: KR6q0573_J_001-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
   - {type: line-break, offset: 8, content: '', id: KR6q0573_J_001-0728b03, ed: J, 'n': 0728b03}
   - {type: xml-element, offset: 8, content: '', id: pJ39p0728b0301, name: p, role: open, attrs: {'xml:id': pJ39p0728b0301}}
   - {type: punctuation, offset: 19, content: ，, id: KR6q0573_J_001-bkkpn1}
@@ -368,6 +364,7 @@ markers:
   - {type: punctuation, offset: 1099, content: 」, id: KR6q0573_J_001-bkkpn278}
   - {type: punctuation, offset: 1101, content: ：, id: KR6q0573_J_001-bkkpn279}
   - {type: punctuation, offset: 1101, content: 「, id: KR6q0573_J_001-bkkpn280}
+  - {type: variant, offset: 1106, length: 1, content: 不《暉洲旲禪師語錄》（日本駒澤大學藏又續藏第42套第1卷第4a頁第1行）, 嘉興: 入}
   - {type: punctuation, offset: 1109, content: ？, id: KR6q0573_J_001-bkkpn281}
   - {type: punctuation, offset: 1109, content: 」, id: KR6q0573_J_001-bkkpn282}
   - {type: punctuation, offset: 1111, content: ：, id: KR6q0573_J_001-bkkpn283}
@@ -1433,4 +1430,4 @@ markers:
   - {type: page-break, offset: 4018, content: '', id: KR6q0573_J_001-0731a, 'n': 0731a, ed: J, source_xml_id: J39.B460.0731a}
   - {type: line-break, offset: 4018, content: '', id: KR6q0573_J_001-0731a01, ed: J, 'n': 0731a01}
   back: []
-hash: sha256:9615257feb84b234c2f0482aa347453c55acfa46399663158019c4046eecfa63
+hash: sha256:c97d453742c3b4ab05bd5733644ff6f7e491b1981e3d8f797f8f24f3aeb4fe77

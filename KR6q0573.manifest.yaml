@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6q0573/v1
 canonical_location: https://kanripo.org/bkk/KR6q0573/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 灤州萬善暉州昊禪師語錄
   identifiers:
-    alt_id:
-    - J39nB460
+    krp: KR6q0573
+    cbeta: J39nB460
+    cbeta_old_id: J39nB460
+    authorityid: CA0006065
+    json_key: JB460
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J39/J39nB460.xml
@@ -15,321 +18,141 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 嘉興
-  label: 嘉興
-  source_xml_id: wit.orig
-- short: J
+- {short: 嘉興, label: 嘉興, source_xml_id: wit.orig}
 assets:
   parts:
-  - {seq: 0, filename: KR6q0573_000.yaml, hash: 'sha256:afe6eb19eda55d68278b64618caa6acc6488c55574e42d62812fc860b200d9a1'}
-  - {seq: 1, filename: KR6q0573_001.yaml, hash: 'sha256:ac7889898e0d8cd6d79f2abab1d6cfcca515329c782bd780ea341d6d055321de'}
-  - {seq: 2, filename: KR6q0573_002.yaml, hash: 'sha256:46e01f76629dfe814c05166ee29531ab5f602c0355fb8cd573f72a7098c4fa28'}
-  - {seq: 3, filename: KR6q0573_003.yaml, hash: 'sha256:ded24baa6da83401ca976bd9e698e452e8d1d022905f24634fb045e9727cc52b'}
-  - {seq: 4, filename: KR6q0573_004.yaml, hash: 'sha256:bbe4271236ed7eb26df6188cd82dbd1e9a35c19a474beb00c8ee15938e84b535'}
-  - {seq: 5, filename: KR6q0573_005.yaml, hash: 'sha256:68faabe13b56674650a3988ea9d4707fb50147498198ce4fad45e32d27051c94'}
-  - {seq: 7, filename: KR6q0573_007.yaml, hash: 'sha256:0433bed8663c80fced40472c88589a64a95002292dcdfe309fc794dd6a543cd4'}
-  - {seq: 8, filename: KR6q0573_008.yaml, hash: 'sha256:824a4ccb6d91ab701a83bbc9126cbddbb2c079a564bcff4dac24a7cdf1c55830'}
+  - {seq: 0, filename: KR6q0573_000.yaml, hash: 'sha256:9e02672afd94fa40581c47ada06e129907ed017f298392f61dbe494845f7ee5e'}
+  - {seq: 1, filename: KR6q0573_001.yaml, hash: 'sha256:45620a62dbf7f4dd3c375b3516395d8fd88b6258b3a41f7f201be247219dede4'}
+  - {seq: 2, filename: KR6q0573_002.yaml, hash: 'sha256:d472f670b889044ead5e30abe6f3dce157411d56985a458bc12d4d81d39ce67d'}
+  - {seq: 3, filename: KR6q0573_003.yaml, hash: 'sha256:a6916306f3682a8270da8458d595b15c29dd63b7322cfd33fe107ecdde37f10e'}
+  - {seq: 4, filename: KR6q0573_004.yaml, hash: 'sha256:f7adf4199ddc01ba71861ce44e8433347d4916a1853312c40e887993ed875433'}
+  - {seq: 5, filename: KR6q0573_005.yaml, hash: 'sha256:e22fbf105a1dbb1112341c3c3296814b12c44c594e48c00a449244d425937074'}
+  - {seq: 7, filename: KR6q0573_007.yaml, hash: 'sha256:63338c4e235b45bc9cff68c8d6720db686b2c1c7466450512faeb5237e474638'}
+  - {seq: 8, filename: KR6q0573_008.yaml, hash: 'sha256:c9d412d6c81a5bdda3587c4af0ff29e37fe4d9c80e70f764494c9289cef24126'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0573_000.markers.yaml, hash: 'sha256:9c8afca98f70ebaae0947477ebd9203d843c3b8819fed94bb958e52070a322ae'}
-  - {seq: 1, role: markers, filename: assets/KR6q0573_001.markers.yaml, hash: 'sha256:28a3aef66560fd23f30d2b66d5b38a5498176323ceb96677fe468f4786894679'}
-  - {seq: 2, role: markers, filename: assets/KR6q0573_002.markers.yaml, hash: 'sha256:0a05c3c7e2c4574a62d2251dfe01413c482e6b199ce957768facee286a20c7ea'}
-  - {seq: 3, role: markers, filename: assets/KR6q0573_003.markers.yaml, hash: 'sha256:55e367df2c14d98b4cace0aa094b6417d4b90d2e129d3634d8e4e8975e97c9b8'}
-  - {seq: 4, role: markers, filename: assets/KR6q0573_004.markers.yaml, hash: 'sha256:da7b9a9a9d7b526298bed809dd63e000891395790e6a2c82bcda3102b5f0568a'}
-  - {seq: 5, role: markers, filename: assets/KR6q0573_005.markers.yaml, hash: 'sha256:d02a83de4e9f2e9c8295a1c88e0862563cef6e329e97488edba80bb4143fbf20'}
-  - {seq: 7, role: markers, filename: assets/KR6q0573_007.markers.yaml, hash: 'sha256:76cab5d12a7874e63b12284c2f9f0018832ea7113986bc698e35816aa482c21b'}
-  - {seq: 8, role: markers, filename: assets/KR6q0573_008.markers.yaml, hash: 'sha256:f0adb1a92b351bfa7183d719c2561b7e54cf64aca40a3a64758dc0d972dbb273'}
+  - {seq: 0, role: markers, filename: assets/KR6q0573_000.markers.yaml, hash: 'sha256:86845fce7e19a76d56d48cb3348d55dc38519f991a0772e52c2530bfcff080d4'}
+  - {seq: 1, role: markers, filename: assets/KR6q0573_001.markers.yaml, hash: 'sha256:288db1c79f56a0226476f6b4f1a6d6b39c583a8f8d1a8fed8e5f80a467c21fa5'}
+  - {seq: 2, role: markers, filename: assets/KR6q0573_002.markers.yaml, hash: 'sha256:79ec9a6c45ea4c6ff75650556027b21cec9ea8a420a2aa6a4455cb14a818c2cc'}
+  - {seq: 3, role: markers, filename: assets/KR6q0573_003.markers.yaml, hash: 'sha256:7686758eb70df6862b9b80d8c37b56e642430e092922620d8fdf45381eb19fd8'}
+  - {seq: 4, role: markers, filename: assets/KR6q0573_004.markers.yaml, hash: 'sha256:daa42842375914471586695de43dbf05c5571c2d7d779be286d4832be97aa83b'}
+  - {seq: 5, role: markers, filename: assets/KR6q0573_005.markers.yaml, hash: 'sha256:3fc1347240cc823da4fb0c88732f9d93c855d0d1e9b587c95731a568b0d945a9'}
+  - {seq: 7, role: markers, filename: assets/KR6q0573_007.markers.yaml, hash: 'sha256:a81edbe025c225d4deb54603a886c459501307678cefc8dcbb947e4b149ec390'}
+  - {seq: 8, role: markers, filename: assets/KR6q0573_008.markers.yaml, hash: 'sha256:58b283edd151c94261d3283ed5685f4e0ccdbff057814f6639a9c3cb8e0f2a8a'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6q0573_J_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6q0573_J_000-mulu-1, span: [front, 0, 0]}
   label: 序
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6q0573_J_000-mulu-2
-    span:
-    - front
-    - 359
-    - 359
+- ref: {seq: 0, marker_id: KR6q0573_J_000-mulu-2, span: [front, 359, 359]}
   label: 目次
   type: mulu
   level: 1
-- ref:
-    seq: 1
-    marker_id: KR6q0573_J_001-juan-start
-    span:
-    - body
-    - 0
-    - 4018
+- ref: {seq: 1, marker_id: KR6q0573_J_001-juan-start, span: [body, 0, 4018]}
   label: 暉州禪師住灤洲澤它萬善寺語錄卷之一
   type: juan
   level: 1
-- ref:
-    seq: 1
-    marker_id: KR6q0573_J_001-mulu-1
-    span:
-    - body
-    - 8
-    - 8
+- ref: {seq: 1, marker_id: KR6q0573_J_001-mulu-1, span: [body, 8, 8]}
   label: 住灤洲澤它萬善寺語錄
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0573_J_002-juan-start
-    span:
-    - body
-    - 0
-    - 1746
+- ref: {seq: 2, marker_id: KR6q0573_J_002-juan-start, span: [body, 0, 1746]}
   label: 灤陽高山石佛禪院暉洲禪師語錄卷之二
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0573_J_002-mulu-1
-    span:
-    - body
-    - 4
-    - 4
+- ref: {seq: 2, marker_id: KR6q0573_J_002-mulu-1, span: [body, 4, 4]}
   label: 住灤陽高山石佛禪院語錄
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0573_J_003-juan-start
-    span:
-    - body
-    - 0
-    - 3211
+- ref: {seq: 3, marker_id: KR6q0573_J_003-juan-start, span: [body, 0, 3211]}
   label: 盛京奉天府華嚴寺暉洲禪師語錄卷之三
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0573_J_003-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 3, marker_id: KR6q0573_J_003-mulu-1, span: [body, 5, 5]}
   label: 住盛京奉天府華嚴寺語錄
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0573_J_004-juan-start
-    span:
-    - body
-    - 0
-    - 3474
+- ref: {seq: 4, marker_id: KR6q0573_J_004-juan-start, span: [body, 0, 3474]}
   label: 三韓寧遠州地藏寺暉洲和尚語錄卷之四
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0573_J_004-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 4, marker_id: KR6q0573_J_004-mulu-1, span: [body, 5, 5]}
   label: 住三韓寧遠州地藏寺語錄
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0573_J_004-mulu-2
-    span:
-    - body
-    - 2778
-    - 2778
+- ref: {seq: 4, marker_id: KR6q0573_J_004-mulu-2, span: [body, 2778, 2778]}
   label: 住遼東剌兒山朝陽寺語錄
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0573_J_005-juan-start
-    span:
-    - body
-    - 0
-    - 3016
+- ref: {seq: 5, marker_id: KR6q0573_J_005-juan-start, span: [body, 0, 3016]}
   label: 暉洲禪師住三韓寧遠州地藏寺語錄卷之五
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0573_J_005-mulu-1
-    span:
-    - body
-    - 6
-    - 6
+- ref: {seq: 5, marker_id: KR6q0573_J_005-mulu-1, span: [body, 6, 6]}
   label: 復住三韓寧遠州地藏寺語錄
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0573_J_005-mulu-2
-    span:
-    - body
-    - 1790
-    - 1790
+- ref: {seq: 5, marker_id: KR6q0573_J_005-mulu-2, span: [body, 1790, 1790]}
   label: 住永平府樂亭聖嚴寺語錄
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0573_J_6a-juan-start
-    span:
-    - body
-    - 0
-    - 6724
+- ref: {seq: 7, marker_id: KR6q0573_J_6a-juan-start, span: [body, 0, 6724]}
   label: 暉洲旲禪師隨錄小參卷之六
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0573_J_6a-mulu-1
-    span:
-    - body
-    - 4
-    - 4
+- ref: {seq: 7, marker_id: KR6q0573_J_6a-mulu-1, span: [body, 4, 4]}
   label: 隨緣小參
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0573_J_6a-mulu-2
-    span:
-    - body
-    - 3210
-    - 3210
+- ref: {seq: 7, marker_id: KR6q0573_J_6a-mulu-2, span: [body, 3210, 3210]}
   label: 垂問
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0573_J_6a-mulu-3
-    span:
-    - body
-    - 4243
-    - 4243
+- ref: {seq: 7, marker_id: KR6q0573_J_6a-mulu-3, span: [body, 4243, 4243]}
   label: 入室機緣
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0573_J_6a-mulu-4
-    span:
-    - body
-    - 4814
-    - 4814
+- ref: {seq: 7, marker_id: KR6q0573_J_6a-mulu-4, span: [body, 4814, 4814]}
   label: 問答機緣
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0573_J_6a-mulu-5
-    span:
-    - body
-    - 5854
-    - 5854
+- ref: {seq: 7, marker_id: KR6q0573_J_6a-mulu-5, span: [body, 5854, 5854]}
   label: 請益
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0573_J_6a-mulu-6
-    span:
-    - body
-    - 6699
-    - 6699
+- ref: {seq: 7, marker_id: KR6q0573_J_6a-mulu-6, span: [body, 6699, 6699]}
   label: 咐囑
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0573_J_6b-juan-start
-    span:
-    - body
-    - 0
-    - 4157
+- ref: {seq: 8, marker_id: KR6q0573_J_6b-juan-start, span: [body, 0, 4158]}
   label: 暉洲旲禪師語錄卷之六下
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0573_J_6b-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 8, marker_id: KR6q0573_J_6b-mulu-1, span: [body, 0, 0]}
   label: 代古
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0573_J_6b-mulu-2
-    span:
-    - body
-    - 150
-    - 150
+- ref: {seq: 8, marker_id: KR6q0573_J_6b-mulu-2, span: [body, 150, 150]}
   label: 別古
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0573_J_6b-mulu-3
-    span:
-    - body
-    - 256
-    - 256
+- ref: {seq: 8, marker_id: KR6q0573_J_6b-mulu-3, span: [body, 256, 256]}
   label: 拈古
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0573_J_6b-mulu-4
-    span:
-    - body
-    - 2276
-    - 2276
+- ref: {seq: 8, marker_id: KR6q0573_J_6b-mulu-4, span: [body, 2277, 2277]}
   label: 頌古
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0573_J_6b-mulu-5
-    span:
-    - body
-    - 3021
-    - 3021
+- ref: {seq: 8, marker_id: KR6q0573_J_6b-mulu-5, span: [body, 3022, 3022]}
   label: 佛事
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0573_J_6b-mulu-6
-    span:
-    - body
-    - 3609
-    - 3609
+- ref: {seq: 8, marker_id: KR6q0573_J_6b-mulu-6, span: [body, 3610, 3610]}
   label: 略狀
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0573_J_6b-mulu-7
-    span:
-    - body
-    - 3918
-    - 3918
+- ref: {seq: 8, marker_id: KR6q0573_J_6b-mulu-7, span: [body, 3919, 3919]}
   label: 附峻峰和尚陞座法語
   type: mulu
   level: 1
-hash: sha256:c01d01a52d17f6659ebd3803aa4900a73988cd782a751bf6199989ffb1a039a0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:55c84602c07e7a2c209c05093a45cb2da7058d52c18001ae2342988c616f81c2
